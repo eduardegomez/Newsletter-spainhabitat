@@ -1,8 +1,10 @@
 # Patrones observados en el repositorio
 
-Análisis realizado sobre `news_semanal_13102026`, `news_semanal_20102026`, `news_semanal_27102026` y `news_semanal_03112026`, y la carpeta preparada `news_semanal_11112026`. Son referencias históricas, no valores que deban perpetuarse.
+Análisis realizado sobre `newsletters/2026/10/2026-10-13`, `newsletters/2026/10/2026-10-20`, `newsletters/2026/10/2026-10-27` y `newsletters/2026/11/2026-11-03`, y la carpeta preparada `newsletters/2026/11/2026-11-11`. Son referencias históricas, no valores que deban perpetuarse.
 
 Actualización del flujo por indicación del usuario: las nuevas ediciones parten únicamente del Word entregado. La skill crea la carpeta de edición con `texto/` y `news_spain.html`, reutiliza el HTML semanal más reciente y solicita las URLs de imágenes y de banners modificados. No crea `images/`. Las menciones a fotos locales de este documento describen solo las ediciones históricas.
+
+Las ediciones semanales se organizan ahora en `newsletters/YYYY/MM/YYYY-MM-DD/`; la edición especial está en `especiales/2026/noche-fevama/`. Las fechas históricas se han conservado según sus carpetas originales, aunque difieran del Word.
 
 ## Diseño reciente
 

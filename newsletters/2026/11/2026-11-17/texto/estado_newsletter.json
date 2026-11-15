@@ -1,7 +1,7 @@
 {
   "fuentes": {
-    "word": "news_semanal_17112026\\texto\\newsletter 17-11.docx",
-    "plantilla": "news_semanal_11112026\\news_spain.html",
+    "word": "newsletters/2026/11/2026-11-17/texto/newsletter 17-11.docx",
+    "plantilla": "newsletters/2026/11/2026-11-11/news_spain.html",
     "plantilla_sha256": "2c33b44e4345383af31d3747e029721183e4a91a48c1dbfeaa0f8005153b58eb",
     "html_sha256": "73eb86aaee3bd55ffdf6dafb5af05375e90206a5d71a2d487cb2d859c2dcecbe"
   },

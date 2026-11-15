@@ -1,0 +1,171 @@
+{
+  "fuentes": {
+    "word": "news_semanal_17112026\\texto\\newsletter 17-11.docx",
+    "plantilla": "news_semanal_11112026\\news_spain.html",
+    "plantilla_sha256": "2c33b44e4345383af31d3747e029721183e4a91a48c1dbfeaa0f8005153b58eb",
+    "html_sha256": "73eb86aaee3bd55ffdf6dafb5af05375e90206a5d71a2d487cb2d859c2dcecbe"
+  },
+  "asunto": "Noticias Spainhábitat: Gran éxito de FIMMA+Maderalia, arranca interiHotel, el Pasaporte Digital de Producto y más…",
+  "noticias": [
+    {
+      "numero": 1,
+      "categoria": "Ferias",
+      "titulo": "FIMMA+Maderalia cierra con expositores y visitantes satisfechos",
+      "descripcion": "La 41ª edición ha concluido con un balance marcado por la especialización de los visitantes y la importante actividad comercial.",
+      "cta": "Saber más",
+      "url_destino": "https://www.spainhabitat.es/fimma-maderalia-clausura-su-41a-edicion-con-30-000-visitantes/",
+      "url_wordpress": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/11/foto-1-2.jpg",
+      "etiqueta_imagen": "<img src=\"\"\r\n                                alt=\"Ferias\"\r\n                                width=\"100%\" height=\"300\"\r\n                                style=\"display: block; border: 0; margin: 0; padding: 0; line-height: 0; border-radius: 12px; width:100%; max-width:100%; height:auto;\"\r\n                                title=\"Ferias\" />",
+      "marcador_imagen": "<!-- PENDIENTE_IMAGEN_NOTICIA_1 -->",
+      "verificacion_imagen": {
+        "estado_http": 200,
+        "tipo": "image/jpeg"
+      }
+    },
+    {
+      "numero": 2,
+      "categoria": "Producto",
+      "titulo": "La exposición Esenciales reunió en Maderalia 150 propuestas innovadoras",
+      "descripcion": "La exposición «Esenciales, Pasarela de Innovación» reunió cerca de 150 propuestas de las empresas expositoras",
+      "cta": "Quiero verlo",
+      "url_destino": "https://www.spainhabitat.es/la-exposicion-esenciales-reunio-en-maderalia-150-propuestas-innovadoras/",
+      "url_wordpress": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/11/foto-2-2.jpg",
+      "etiqueta_imagen": "<img class=\"news-card-image\" src=\"\"\r\n                              alt=\"La exposición Esenciales reunió en Maderalia 150 propuestas innovadoras\"\r\n                              width=\"100%\" height=\"180\"\r\n                              style=\"border-radius: 10px; display: block; border: 0; width:100%; max-width: 100%; height:auto;\"\r\n                              title=\"La exposición Esenciales reunió en Maderalia 150 propuestas innovadoras\" />",
+      "marcador_imagen": "<!-- PENDIENTE_IMAGEN_NOTICIA_2 -->",
+      "verificacion_imagen": {
+        "estado_http": 200,
+        "tipo": "image/jpeg"
+      }
+    },
+    {
+      "numero": 3,
+      "categoria": "Ferias",
+      "titulo": "Arranca interiHotel MAD, la feria del hospitality en Madrid",
+      "descripcion": "Del 17 al 19 de noviembre en IFEMA, más de 14.000 profesionales, 350 marcas expositoras y más de 240 ponentes internacionales del sector hospitality.",
+      "cta": "Leer más",
+      "url_destino": "https://www.spainhabitat.es/interihotel-mad26-diseno-hospitality/",
+      "url_wordpress": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/11/foto-3-2.jpg",
+      "etiqueta_imagen": "<img class=\"news-card-image\" src=\"\"\r\n                              alt=\"Arranca interiHotel MAD, la feria del hospitality en Madrid\"\r\n                              width=\"100%\" height=\"180\"\r\n                              style=\"border-radius: 10px; display: block; border: 0; width:100%; max-width: 100%; height:auto;\"\r\n                              title=\"Arranca interiHotel MAD, la feria del hospitality en Madrid\" />",
+      "marcador_imagen": "<!-- PENDIENTE_IMAGEN_NOTICIA_3 -->",
+      "verificacion_imagen": {
+        "estado_http": 200,
+        "tipo": "image/jpeg"
+      }
+    },
+    {
+      "numero": 4,
+      "categoria": "Jornada",
+      "titulo": "El pasaporte digital y el ecodiseño protagonizan una jornada en Maderalia",
+      "descripcion": "La implantación del ecodiseño y del Pasaporte Digital de Producto (DPP) centró una jornada profesional organizada por Aidimme.",
+      "cta": "Saber más",
+      "url_destino": "https://www.spainhabitat.es/el-ecodiseno-y-el-pasaporte-digital-en-una-jornada-organizada-por-aidimme-y-fevama/",
+      "url_wordpress": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/11/foto-4-2.jpg",
+      "etiqueta_imagen": "<img class=\"news-card-image\" src=\"\"\r\n                              alt=\"El pasaporte digital y el ecodiseño protagonizan una jornada en Maderalia\"\r\n                              width=\"100%\" height=\"180\"\r\n                              style=\"border-radius: 10px; display: block; border: 0; width:100%; max-width: 100%; height:auto;\"\r\n                              title=\"El pasaporte digital y el ecodiseño protagonizan una jornada en Maderalia\" />",
+      "marcador_imagen": "<!-- PENDIENTE_IMAGEN_NOTICIA_4 -->",
+      "verificacion_imagen": {
+        "estado_http": 200,
+        "tipo": "image/jpeg"
+      }
+    },
+    {
+      "numero": 5,
+      "categoria": "Ferias",
+      "titulo": "Heimtextil 2027 apuesta por la innovación textil y el diseño",
+      "descripcion": "Se celebrará del 12 al 15 de enero en Frankfurt y reunirá alrededor de 2.900 expositores internacionales con una oferta centrada en la calidad, funcionalidad y durabilidad de los textiles",
+      "cta": "Más info",
+      "url_destino": "https://www.spainhabitat.es/heimtextil-2027-apuesta-por-la-innovacion-textil-y-el-diseno/",
+      "url_wordpress": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/11/foto-5-2.jpg",
+      "etiqueta_imagen": "<img class=\"news-card-image\" src=\"\"\r\n                              alt=\"Heimtextil 2027 apuesta por la innovación textil y el diseño\"\r\n                              width=\"100%\" height=\"180\"\r\n                              style=\"border-radius: 10px; display: block; border: 0; width:100%; max-width: 100%; height:auto;\"\r\n                              title=\"Heimtextil 2027 apuesta por la innovación textil y el diseño\" />",
+      "marcador_imagen": "<!-- PENDIENTE_IMAGEN_NOTICIA_5 -->",
+      "verificacion_imagen": {
+        "estado_http": 200,
+        "tipo": "image/jpeg"
+      }
+    },
+    {
+      "numero": 6,
+      "categoria": "Contract",
+      "titulo": "Claves y tendencias en interiorismo retail",
+      "descripcion": "El equipamiento para espacios retail se apoya cada vez más en soluciones técnicas capaces de integrar funcionalidad, identidad de marca y experiencia de usuario.",
+      "cta": "Quiero verlo",
+      "url_destino": "https://www.spainhabitat.es/proveedores-diseno-retail-equipamiento-comercial/",
+      "url_wordpress": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/11/foto-6-2.jpg",
+      "etiqueta_imagen": "<img class=\"news-card-image\" src=\"\"\r\n                              alt=\"Claves y tendencias en interiorismo retail\"\r\n                              width=\"100%\" height=\"180\"\r\n                              style=\"border-radius: 10px; display: block; border: 0; width:100%; max-width: 100%; height:auto;\"\r\n                              title=\"Claves y tendencias en interiorismo retail\" />",
+      "marcador_imagen": "<!-- PENDIENTE_IMAGEN_NOTICIA_6 -->",
+      "verificacion_imagen": {
+        "estado_http": 200,
+        "tipo": "image/jpeg"
+      }
+    },
+    {
+      "numero": 7,
+      "categoria": "Producto",
+      "titulo": "Automatización y gestión inteligente del almacén con Felder Group",
+      "descripcion": "Conoce el sistema de almacenamiento automático de tableros Format4 c-motion dynamics de Felder Group.",
+      "cta": "sigue leyendo",
+      "url_destino": "https://www.spainhabitat.es/almacenamiento-automatico-tableros-felder/",
+      "url_wordpress": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/11/foto-7-2.jpg",
+      "etiqueta_imagen": "<img class=\"news-card-image\" src=\"\"\r\n                              alt=\"Automatización y gestión inteligente del almacén con Felder Group\"\r\n                              width=\"100%\" height=\"180\"\r\n                              style=\"border-radius: 10px; display: block; border: 0; width:100%; max-width: 100%; height:auto;\"\r\n                              title=\"Automatización y gestión inteligente del almacén con Felder Group\" />",
+      "marcador_imagen": "<!-- PENDIENTE_IMAGEN_NOTICIA_7 -->",
+      "verificacion_imagen": {
+        "estado_http": 200,
+        "tipo": "image/jpeg"
+      }
+    }
+  ],
+  "banners_modificados": [
+    {
+      "id": "ferramol",
+      "nombre": "FERRAMOL",
+      "url_destino": "https://ferramol.com/",
+      "url_wordpress": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/11/Ferramol.gif",
+      "etiqueta_imagen": "<img src=\"\"\r\n                        alt=\"FERRAMOL (banner)\"\r\n                        width=\"180\"\r\n                        style=\"display:block;border:0;width:100%;max-width:180px;height:auto;\"\r\n                        title=\"FERRAMOL (banner)\" />",
+      "marcador_imagen": "<!-- PENDIENTE_IMAGEN_BANNER_FERRAMOL -->",
+      "posicion": "Misma posición que el banner sustituido",
+      "sustituye": "ferramol.jpg",
+      "verificacion_imagen": {
+        "estado_http": 200,
+        "tipo": "image/gif"
+      }
+    },
+    {
+      "id": "interihotel",
+      "nombre": "INTERIHOTEL",
+      "url_destino": "https://interihotel.com/?utm_source=spainhabitat&utm_medium=banner&utm_campaign=ihMAD26_spainhabitat",
+      "url_wordpress": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/11/interihotel-madrid-2026.gif",
+      "etiqueta_imagen": "<img src=\"\"\r\n                        width=\"270\"\r\n                        style=\"display:block;border:0;width:100%;max-width:270px;height:auto;\"\r\n                        alt=\"INTERIHOTEL (banner)\"\r\n                        title=\"INTERIHOTEL (banner)\" />",
+      "marcador_imagen": "<!-- PENDIENTE_IMAGEN_BANNER_INTERIHOTEL -->",
+      "posicion": "Misma posición que el banner sustituido",
+      "sustituye": "banner-news-maderalia.gif",
+      "verificacion_imagen": {
+        "estado_http": 200,
+        "tipo": "image/gif",
+        "bytes": 120151
+      },
+      "rotulo_visible": "INTERIHOTEL"
+    },
+    {
+      "id": "resuinsa",
+      "nombre": "RESUINSA",
+      "url_destino": "https://resuinsahome.com/es/?utm_source=spainhabitat&utm_medium=banner&utm_campaign=oct_25",
+      "url_wordpress": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/11/Banner-publi-spainhabitat-Resuinsa.V3.gif",
+      "etiqueta_imagen": "<img src=\"\"\r\n                        width=\"270\"\r\n                        style=\"display:block;border:0;width:100%;max-width:270px;height:auto;\"\r\n                        alt=\"RESUINSA (banner)\"\r\n                        title=\"RESUINSA (banner)\" />",
+      "marcador_imagen": "<!-- PENDIENTE_IMAGEN_BANNER_RESUINSA -->",
+      "posicion": "Misma posición que el banner sustituido",
+      "sustituye": "banner-BIESSE.jpg",
+      "verificacion_imagen": {
+        "estado_http": 200,
+        "tipo": "image/gif"
+      },
+      "rotulo_visible": "RESUINSA"
+    }
+  ],
+  "incidencias": [
+    "La noticia 1 contiene un hipervínculo oculto antiguo; se utiliza la URL visible del Word.",
+    "Se conserva el enlace heredado a Orgatec del banner superior SCM, fuera del alcance de los cambios."
+  ],
+  "pendientes": [
+    "Revisión visual no realizada: el navegador de esta sesión bloqueó la apertura de archivos locales.",
+    "Prueba de campaña en Brevo no realizada."
+  ]
+}

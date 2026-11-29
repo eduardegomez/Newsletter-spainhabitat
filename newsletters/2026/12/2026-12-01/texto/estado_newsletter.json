@@ -1,0 +1,132 @@
+{
+  "fuentes": {
+    "word": "newsletters/2026/12/2026-12-01/texto/newsletter 1-12.docx",
+    "plantilla": "newsletters/2026/11/2026-11-22/news_spain.html",
+    "plantilla_sha256": "47b8c5183d1118efc71f0b9f8a053c9c9b10eb34d25aec9f0776fc1efdfc1934",
+    "html_sha256": "43d23516cb317bd3b4028d49addb980eafa27110114ed95c2aa02395cb585399"
+  },
+  "asunto": "Noticias Spainhabitat: Tendencias, Entrevistas, Interiorismo, Normativa… Una nevada de actualidad.",
+  "noticias": [
+    {
+      "numero": 1,
+      "categoria": "Tendencias",
+      "titulo": "Herrajes: pequeñas piezas, grandes cambios",
+      "descripcion": "Estética, ergonomía, sostenibilidad e integración tecnológica marcan una nueva generación de soluciones que transforman el mueble.",
+      "cta": "¡Quiero verlo!",
+      "url_destino": "https://www.spainhabitat.es/tendencias-en-herrajes-2027-pequenas-piezas-grandes-cambios/",
+      "url_wordpress": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/11/foto-1-4.jpg",
+      "etiqueta_imagen": "<img src=\"\"\n                                alt=\"Herrajes: pequeñas piezas, grandes cambios\"\n                                width=\"100%\" height=\"300\"\n                                style=\"display: block; border: 0; margin: 0; padding: 0; line-height: 0; border-radius: 12px; width:100%; max-width:100%; height:auto;\"\n                                title=\"Herrajes: pequeñas piezas, grandes cambios\" />",
+      "marcador_imagen": "<!-- PENDIENTE_IMAGEN_NOTICIA_1 -->",
+      "verificacion_imagen": {
+        "estado_http": 200,
+        "tipo": "image/jpeg"
+      }
+    },
+    {
+      "numero": 2,
+      "categoria": "Premios",
+      "titulo": "El restaurante Chitón y el Hotel Palacio de los Ángeles, premios interiHotel",
+      "descripcion": "Los proyectos de De la Villa Studio y Trenchs Studio, han sido reconocidos junto a Lázaro Rosa-Violán por su trayectoria profesional.",
+      "cta": "Leer más",
+      "url_destino": "https://www.spainhabitat.es/el-restaurante-chiton-premio-al-mejor-restairante-en-interihotel-mad26/",
+      "url_wordpress": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/11/foto-2-4.jpg",
+      "etiqueta_imagen": "<img class=\"news-card-image\" src=\"\"\n                              alt=\"El restaurante Chitón y el Hotel Palacio de los Ángeles, premios interiHotel\"\n                              width=\"100%\" height=\"180\"\n                              style=\"border-radius: 10px; display: block; border: 0; width:100%; max-width: 100%; height:auto;\"\n                              title=\"El restaurante Chitón y el Hotel Palacio de los Ángeles, premios interiHotel\" />",
+      "marcador_imagen": "<!-- PENDIENTE_IMAGEN_NOTICIA_2 -->",
+      "verificacion_imagen": {
+        "estado_http": 200,
+        "tipo": "image/jpeg"
+      }
+    },
+    {
+      "numero": 3,
+      "categoria": "Entrevistas",
+      "titulo": "Candy Montoro, CEO de Montoro Arquitectura Efímera",
+      "descripcion": "La CEO de la empresa asociada de Asemad, analiza la evolución de la carpintería para instalaciones y arquitectura efímera.",
+      "cta": "Ver entrevista",
+      "url_destino": "https://www.spainhabitat.es/candy-montoro-carpinteria-arquitectura-efimera/",
+      "url_wordpress": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/11/foto-3-4.jpg",
+      "etiqueta_imagen": "<img class=\"news-card-image\" src=\"\"\n                              alt=\"Candy Montoro, CEO de Montoro Arquitectura Efímera\"\n                              width=\"100%\" height=\"180\"\n                              style=\"border-radius: 10px; display: block; border: 0; width:100%; max-width: 100%; height:auto;\"\n                              title=\"Candy Montoro, CEO de Montoro Arquitectura Efímera\" />",
+      "marcador_imagen": "<!-- PENDIENTE_IMAGEN_NOTICIA_3 -->",
+      "verificacion_imagen": {
+        "estado_http": 200,
+        "tipo": "image/jpeg"
+      }
+    },
+    {
+      "numero": 4,
+      "categoria": "Empresa",
+      "titulo": "Aidimme celebra su X aniversario en el Oceanogràfic de València",
+      "descripcion": "Un encuentro institucional en el que el Instituto Tecnológico realizó un balance de su trayectoria.",
+      "cta": "Quiero verlo",
+      "url_destino": "https://www.spainhabitat.es/aidimme-celebra-diez-anos-al-servicio-de-la-industria/",
+      "url_wordpress": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/11/fot6o-4.jpg",
+      "etiqueta_imagen": "<img class=\"news-card-image\" src=\"\"\n                              alt=\"Aidimme celebra su X aniversario en el Oceanogràfic de València\"\n                              width=\"100%\" height=\"180\"\n                              style=\"border-radius: 10px; display: block; border: 0; width:100%; max-width: 100%; height:auto;\"\n                              title=\"Aidimme celebra su X aniversario en el Oceanogràfic de València\" />",
+      "marcador_imagen": "<!-- PENDIENTE_IMAGEN_NOTICIA_4 -->",
+      "verificacion_imagen": {
+        "estado_http": 200,
+        "tipo": "image/jpeg"
+      }
+    },
+    {
+      "numero": 5,
+      "categoria": "Entrevista",
+      "titulo": "“El reglamento EUDR es un examen que puede abrir oportunidades”",
+      "descripcion": "Hablamos con Natxo Hernández, creador de la herramienta 17ODS sobre las dificultades que encuentran las empresas del hábitat para aplicar la EUDR.",
+      "cta": "Leer más",
+      "url_destino": "https://www.spainhabitat.es/la-eudr-no-es-un-regalo-es-un-examen/",
+      "url_wordpress": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/11/foto-5-4.jpg",
+      "etiqueta_imagen": "<img class=\"news-card-image\" src=\"\"\n                              alt=\"“El reglamento EUDR es un examen que puede abrir oportunidades”\"\n                              width=\"100%\" height=\"180\"\n                              style=\"border-radius: 10px; display: block; border: 0; width:100%; max-width: 100%; height:auto;\"\n                              title=\"“El reglamento EUDR es un examen que puede abrir oportunidades”\" />",
+      "marcador_imagen": "<!-- PENDIENTE_IMAGEN_NOTICIA_5 -->",
+      "verificacion_imagen": {
+        "estado_http": 200,
+        "tipo": "image/jpeg"
+      }
+    },
+    {
+      "numero": 6,
+      "categoria": "Tendencias",
+      "titulo": "La IA generativa en el sector hospitality",
+      "descripcion": "Un informe detecta las tendencias de uso de IA generativa en hospitality y propone un marco para entender cómo aplicarla de forma estratégica.",
+      "cta": "Ver noticia",
+      "url_destino": "https://www.spainhabitat.es/conoce-las-tendencias-en-ia-generativa-para-hospitality/",
+      "url_wordpress": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/11/foto-6-4.jpg",
+      "etiqueta_imagen": "<img class=\"news-card-image\" src=\"\"\n                              alt=\"La IA generativa en el sector hospitality\"\n                              width=\"100%\" height=\"180\"\n                              style=\"border-radius: 10px; display: block; border: 0; width:100%; max-width: 100%; height:auto;\"\n                              title=\"La IA generativa en el sector hospitality\" />",
+      "marcador_imagen": "<!-- PENDIENTE_IMAGEN_NOTICIA_6 -->",
+      "verificacion_imagen": {
+        "estado_http": 200,
+        "tipo": "image/jpeg"
+      }
+    },
+    {
+      "numero": 7,
+      "categoria": "Tecnología",
+      "titulo": "“El mercado español de maquinaria mantiene una buena evolución”",
+      "descripcion": "Entrevistamos a Marco Pedronici, director General de SCM España durante su participación en FIMMA.",
+      "cta": "Quiero verlo",
+      "url_destino": "https://www.spainhabitat.es/el-mercado-espanol-de-maquinaria-mantiene-una-buena-evolucion/",
+      "url_wordpress": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/11/foto-7-4.jpg",
+      "etiqueta_imagen": "<img class=\"news-card-image\" src=\"\"\n                              alt=\"“El mercado español de maquinaria mantiene una buena evolución”\"\n                              width=\"100%\" height=\"180\"\n                              style=\"border-radius: 10px; display: block; border: 0; width:100%; max-width: 100%; height:auto;\"\n                              title=\"“El mercado español de maquinaria mantiene una buena evolución”\" />",
+      "marcador_imagen": "<!-- PENDIENTE_IMAGEN_NOTICIA_7 -->",
+      "verificacion_imagen": {
+        "estado_http": 200,
+        "tipo": "image/jpeg"
+      }
+    }
+  ],
+  "banners_modificados": [],
+  "incidencias": [
+    "El encabezado del Word indica NEWSLETTER 6/10; se usa 2026-12-01 según indicación del usuario.",
+    "Noticia 1: hipervínculo heredado https://youtu.be/DcP63k-4s9o; se utiliza la URL visible https://www.spainhabitat.es/tendencias-en-herrajes-2027-pequenas-piezas-grandes-cambios/",
+    "Noticia 2: hipervínculo heredado https://www.spainhabitat.es/valencia-inspira-diseno-2026-balance/; se utiliza la URL visible https://www.spainhabitat.es/el-restaurante-chiton-premio-al-mejor-restairante-en-interihotel-mad26/",
+    "Noticia 3: hipervínculo heredado https://www.spainhabitat.es/fimma-maderalia-2026-crecimiento-internacionalizacion/; se utiliza la URL visible https://www.spainhabitat.es/candy-montoro-carpinteria-arquitectura-efimera/",
+    "Noticia 3: hipervínculo heredado https://www.spainhabitat.es/fimma-maderalia-2026-crecimiento-internacionalizacion/; se utiliza la URL visible https://www.spainhabitat.es/candy-montoro-carpinteria-arquitectura-efimera/",
+    "Noticia 4: hipervínculo heredado https://www.spainhabitat.es/andreu-world-25-anos-impulsando-el-diseno-del-futuro/; se utiliza la URL visible https://www.spainhabitat.es/aidimme-celebra-diez-anos-al-servicio-de-la-industria/",
+    "Noticia 5: hipervínculo heredado https://www.spainhabitat.es/interihotel-mad26-diseno-hospitality/; se utiliza la URL visible https://www.spainhabitat.es/la-eudr-no-es-un-regalo-es-un-examen/",
+    "Noticia 5: hipervínculo heredado https://www.spainhabitat.es/interihotel-mad26-diseno-hospitality/; se utiliza la URL visible https://www.spainhabitat.es/la-eudr-no-es-un-regalo-es-un-examen/",
+    "Noticia 7: hipervínculo heredado https://www.spainhabitat.es/silky-acabado-antihuellas-lamidecor/; se utiliza la URL visible https://www.spainhabitat.es/el-mercado-espanol-de-maquinaria-mantiene-una-buena-evolucion/"
+  ],
+  "pendientes": [
+    "Revisión visual no realizada: la política del navegador bloquea archivos locales.",
+    "Prueba en Brevo no realizada."
+  ]
+}

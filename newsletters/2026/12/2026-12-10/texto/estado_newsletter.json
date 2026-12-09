@@ -1,0 +1,146 @@
+{
+  "fecha": "2026-12-10",
+  "fuentes": {
+    "word": "newsletters/2026/12/2026-12-10/texto/newsletter 10-12.docx",
+    "plantilla": "newsletters/2026/12/2026-12-01/news_spain.html",
+    "plantilla_sha256": "e6ab8de44873f8646332c638030594102b5c24d8a2bd7c8319ec225809e4e74e",
+    "html_sha256": "f5d4d0e1f2743451530dabe7d2477ee3b395d3ed8fd26d4e71efedbe4a7848ee"
+  },
+  "asunto": "Noticias Spainhábitat: Estilos para decorar por Navidad, 40 aniversario de FAMO, Foro Microcluster Madera y Mueble y más...",
+  "noticias": [
+    {
+      "numero": 1,
+      "categoria": "Tendencias",
+      "titulo": "4 Estilos para transformar el hogar por Navidad",
+      "descripcion": "Las propuestas en decoración navideña se mueven entre la recuperación de los clásicos, la inspiración en la naturaleza y la incorporación de referencias procedentes del mundo de la moda.",
+      "cta": "¡Quiero verlo!",
+      "url_destino": "https://www.spainhabitat.es/decoracion-navidena-cuatro-estilos-para-transformar-el-hogar/",
+      "url_wordpress": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/12/foto-1.jpg",
+      "verificacion_imagen": {
+        "estado_http": 200,
+        "tipo": "image/jpeg"
+      },
+      "etiqueta_imagen": "<img src=\"\"\n                                alt=\"4 Estilos para transformar el hogar por Navidad\"\n                                width=\"100%\" height=\"300\"\n                                style=\"display: block; border: 0; margin: 0; padding: 0; line-height: 0; border-radius: 12px; width:100%; max-width:100%; height:auto;\"\n                                title=\"4 Estilos para transformar el hogar por Navidad\" />",
+      "marcador_imagen": "<!-- PENDIENTE_IMAGEN_NOTICIA_1 -->"
+    },
+    {
+      "numero": 2,
+      "categoria": "Formación",
+      "titulo": "Foro Microclúster Madera y Mueble",
+      "descripcion": "Una mesa de expertos con empresarios, centros de formación, asociaciones e instituciones analizó las necesidades formativas del sector.",
+      "cta": "Saber más",
+      "url_destino": "http://www.spainhabitat.es/el-sector-reclama-una-fp-mas-conectada-con-la-realidad-empresarial/",
+      "url_wordpress": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/12/foto-2.jpg",
+      "verificacion_imagen": {
+        "estado_http": 200,
+        "tipo": "image/jpeg"
+      },
+      "etiqueta_imagen": "<img class=\"news-card-image\" src=\"\"\n                              alt=\"Foro Microclúster Madera y Mueble\"\n                              width=\"100%\" height=\"180\"\n                              style=\"border-radius: 10px; display: block; border: 0; width:100%; max-width: 100%; height:auto;\"\n                              title=\"Foro Microclúster Madera y Mueble\" />",
+      "marcador_imagen": "<!-- PENDIENTE_IMAGEN_NOTICIA_2 -->"
+    },
+    {
+      "numero": 3,
+      "categoria": "Empresa",
+      "titulo": "FAMO: 40 años impulsando el mueble de oficina",
+      "descripcion": "Los Fabricantes Asociados de Mobiliario de Oﬁcina y Contract Corporativo celebraron su 40 aniversario en el Colegio Oficial de Arquitectos de Madrid.",
+      "cta": "Leer más",
+      "url_destino": "https://www.spainhabitat.es/famo-40-anos-impulsando-la-industria-del-mueble-de-oficina/",
+      "url_wordpress": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/12/foto-3.jpg",
+      "verificacion_imagen": {
+        "estado_http": 200,
+        "tipo": "image/jpeg"
+      },
+      "etiqueta_imagen": "<img class=\"news-card-image\" src=\"\"\n                              alt=\"FAMO: 40 años impulsando el mueble de oficina\"\n                              width=\"100%\" height=\"180\"\n                              style=\"border-radius: 10px; display: block; border: 0; width:100%; max-width: 100%; height:auto;\"\n                              title=\"FAMO: 40 años impulsando el mueble de oficina\" />",
+      "marcador_imagen": "<!-- PENDIENTE_IMAGEN_NOTICIA_3 -->"
+    },
+    {
+      "numero": 4,
+      "categoria": "Producto",
+      "titulo": "Finfloor de Finsa, para dar continuidad a los proyectos",
+      "descripcion": "La renovación de la colección Finfloor Original incorpora ocho diseños inspirados en la madera.",
+      "cta": "Quiero verlo",
+      "url_destino": "https://www.spainhabitat.es/suelos-laminados-finfloor-finsa/",
+      "url_wordpress": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/12/foto-4.jpg",
+      "verificacion_imagen": {
+        "estado_http": 200,
+        "tipo": "image/jpeg"
+      },
+      "etiqueta_imagen": "<img class=\"news-card-image\" src=\"\"\n                              alt=\"Finfloor de Finsa, para dar continuidad a los proyectos\"\n                              width=\"100%\" height=\"180\"\n                              style=\"border-radius: 10px; display: block; border: 0; width:100%; max-width: 100%; height:auto;\"\n                              title=\"Finfloor de Finsa, para dar continuidad a los proyectos\" />",
+      "marcador_imagen": "<!-- PENDIENTE_IMAGEN_NOTICIA_4 -->"
+    },
+    {
+      "numero": 5,
+      "categoria": "Empresa",
+      "titulo": "Nuevo convenio entre Fevama y Caixa Popular",
+      "descripcion": "La Federación renueva su acuerdo con la entidad financiera para ofrecer productos y servicios a las empresas asociadas.",
+      "cta": "Más info",
+      "url_destino": "https://www.spainhabitat.es/fevama-y-caixa-popular-y-renuevan-su-acuerdo-de-apoyo-financiero/",
+      "url_wordpress": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/12/foto-5.jpg",
+      "verificacion_imagen": {
+        "estado_http": 200,
+        "tipo": "image/jpeg"
+      },
+      "etiqueta_imagen": "<img class=\"news-card-image\" src=\"\"\n                              alt=\"Nuevo convenio entre Fevama y Caixa Popular\"\n                              width=\"100%\" height=\"180\"\n                              style=\"border-radius: 10px; display: block; border: 0; width:100%; max-width: 100%; height:auto;\"\n                              title=\"Nuevo convenio entre Fevama y Caixa Popular\" />",
+      "marcador_imagen": "<!-- PENDIENTE_IMAGEN_NOTICIA_5 -->"
+    },
+    {
+      "numero": 6,
+      "categoria": "Producto",
+      "titulo": "Nuevos herrajes de Verdú",
+      "descripcion": "Esta edición del catálogo incluye tiradores, herrajes y accesorios para tapicería, iluminación, mesas o carpintería técnica para puertas, entre otros.",
+      "cta": "Ver más",
+      "url_destino": "https://www.spainhabitat.es/verdu-nuevo-catalogo-tecnico-de-herrajes/",
+      "url_wordpress": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/12/foto-6.jpg",
+      "verificacion_imagen": {
+        "estado_http": 200,
+        "tipo": "image/jpeg"
+      },
+      "etiqueta_imagen": "<img class=\"news-card-image\" src=\"\"\n                              alt=\"Nuevos herrajes de Verdú\"\n                              width=\"100%\" height=\"180\"\n                              style=\"border-radius: 10px; display: block; border: 0; width:100%; max-width: 100%; height:auto;\"\n                              title=\"Nuevos herrajes de Verdú\" />",
+      "marcador_imagen": "<!-- PENDIENTE_IMAGEN_NOTICIA_6 -->"
+    },
+    {
+      "numero": 7,
+      "categoria": "Tecnología",
+      "titulo": "Novedades Biesse: entre la productividad y la versatilidad",
+      "descripcion": "Soluciones avanzadas de canteado y digitalización, y un espacio estratégico dedicado a la multimaterialidad protagonizan las novedades mostradas en FIMMA.",
+      "cta": "sigue leyendo",
+      "url_destino": "https://www.spainhabitat.es/productividad-y-versatilidad-lo-mas-destacado-de-las-maquinas-de-biesse-en-fimma/",
+      "url_wordpress": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/12/foto-7.jpg",
+      "verificacion_imagen": {
+        "estado_http": 200,
+        "tipo": "image/jpeg"
+      },
+      "etiqueta_imagen": "<img class=\"news-card-image\" src=\"\"\n                              alt=\"Novedades Biesse: entre la productividad y la versatilidad\"\n                              width=\"100%\" height=\"180\"\n                              style=\"border-radius: 10px; display: block; border: 0; width:100%; max-width: 100%; height:auto;\"\n                              title=\"Novedades Biesse: entre la productividad y la versatilidad\" />",
+      "marcador_imagen": "<!-- PENDIENTE_IMAGEN_NOTICIA_7 -->"
+    }
+  ],
+  "banners_modificados": [
+    {
+      "anunciante": "BIESSE",
+      "sustituye": "INTERIHOTEL",
+      "posicion": "Primero de la fila de dos banners, junto a RESUINSA",
+      "url_imagen": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/12/Banner-300x250-Rover-Cut-Pro-1.jpg",
+      "url_destino": "https://biesse.com/es/es/machines-wood/wood-cutting/rover-cut-pro-s-t/",
+      "verificacion": {
+        "imagen_http": 200,
+        "tipo": "image/jpeg",
+        "destino_http": 200
+      }
+    }
+  ],
+  "incidencias": [
+    "Asunto del Word sustituido por el asunto facilitado por el usuario.",
+    "Noticia 2: URL visible sin protocolo; se conserva http del hipervínculo asociado.",
+    "Ancho fijo de 600 px heredado de la plantilla: desbordamiento horizontal en viewport de 375 px. CSS y banners conservados."
+  ],
+  "pendientes": [
+    "Prueba de campaña en Brevo no realizada."
+  ],
+  "comprobaciones": {
+    "editorial": "7 noticias contrastadas con el Word; asunto del usuario aplicado",
+    "imagenes": "7 respuestas HTTP 200 image/jpeg",
+    "estructura": "Noticias, cabecera, pie, CSS y demás banners conservados; solo sustituido el bloque INTERIHOTEL por BIESSE.",
+    "vista_previa": "Banner BIESSE revisado en Chrome a 600 y 375 px. Se conserva el desbordamiento móvil heredado registrado.",
+    "enlaces_destino": "Copiados del Word; disponibilidad no comprobada"
+  }
+}

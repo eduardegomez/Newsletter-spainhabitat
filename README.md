@@ -4,7 +4,7 @@ Repositorio privado de newsletters de Spainhábitat para Brevo. Las ediciones se
 
 ## Edición en curso
 
-**10/12/2026** · [Abrir carpeta](newsletters/2026/12/2026-12-10/) · [HTML para Brevo](newsletters/2026/12/2026-12-10/news_spain.html) · [Textos y Word](newsletters/2026/12/2026-12-10/texto/)
+**15/12/2026** · [Abrir carpeta](newsletters/2026/12/2026-12-15/) · [HTML para Brevo](newsletters/2026/12/2026-12-15/news_spain.html) · [Textos y Word](newsletters/2026/12/2026-12-15/texto/)
 
 Este acceso indica la edición de trabajo, no confirma que la campaña se haya enviado. Al empezar una nueva edición, se actualiza este enlace y el índice.
 
@@ -42,7 +42,7 @@ Fechas más recientes primero. Cada fecha abre la carpeta completa de esa edici�
 
 | Mes | Ediciones |
 | --- | --- |
-| Diciembre | [10/12](newsletters/2026/12/2026-12-10/) · [01/12](newsletters/2026/12/2026-12-01/) |
+| Diciembre | [15/12](newsletters/2026/12/2026-12-15/) · [10/12](newsletters/2026/12/2026-12-10/) · [01/12](newsletters/2026/12/2026-12-01/) |
 | Noviembre | [22/11](newsletters/2026/11/2026-11-22/) · [17/11](newsletters/2026/11/2026-11-17/) · [11/11](newsletters/2026/11/2026-11-11/) · [03/11](newsletters/2026/11/2026-11-03/) |
 | Octubre | [27/10](newsletters/2026/10/2026-10-27/) · [20/10](newsletters/2026/10/2026-10-20/) · [13/10](newsletters/2026/10/2026-10-13/) · [06/10](newsletters/2026/10/2026-10-06/) |
 | Septiembre | [29/09](newsletters/2026/09/2026-09-29/) · [22/09](newsletters/2026/09/2026-09-22/) · [15/09](newsletters/2026/09/2026-09-15/) · [08/09](newsletters/2026/09/2026-09-08/) · [01/09](newsletters/2026/09/2026-09-01/) |

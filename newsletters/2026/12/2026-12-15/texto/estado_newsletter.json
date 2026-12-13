@@ -1,0 +1,130 @@
+{
+  "fuentes": {
+    "word": "newsletters/2026/12/2026-12-15/texto/news 15-12.docx",
+    "plantilla": "newsletters/2026/12/2026-12-01/news_spain.html",
+    "plantilla_sha256": "43d23516cb317bd3b4028d49addb980eafa27110114ed95c2aa02395cb585399",
+    "banners": "newsletters/2026/12/2026-12-10/news_spain.html",
+    "banners_sha256": "49cb0b4d9a1517ef786ea7896aa0887e7bd1d53fe4f833fa5ea0548c2baa01ea",
+    "html_sha256": "0fb0bb40a14ef1d332e9e99dc4bc3a2863b73af33d6848915668656e56450014"
+  },
+  "asunto": "Noticias Spain Hábitat: El Color Pantone 2027 en interiorismo, Valencia Capital Europea de la Innovación y más…",
+  "noticias": [
+    {
+      "numero": 1,
+      "categoria": "Actualidad",
+      "titulo": "València ya es la nueva Capital Europea de la Innovación 2027",
+      "descripcion": "La distinción contribuirá al desarrollo de proyectos orientados a la sostenibilidad, la transformación urbana y la calidad de vida de las personas.",
+      "cta": "Leer más",
+      "url_destino": "https://www.spainhabitat.es/valencia-capital-europea-de-la-innovacion-2027/",
+      "url_wordpress": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/12/foto-1-1.jpg",
+      "etiqueta_imagen": "<img src=\"\"\n                                alt=\"València ya es la nueva Capital Europea de la Innovación 2027\"\n                                width=\"100%\" height=\"300\"\n                                style=\"display: block; border: 0; margin: 0; padding: 0; line-height: 0; border-radius: 12px; width:100%; max-width:100%; height:auto;\"\n                                title=\"València ya es la nueva Capital Europea de la Innovación 2027\" />",
+      "marcador_imagen": "<!-- PENDIENTE_IMAGEN_NOTICIA_1 -->",
+      "verificacion_imagen": {
+        "no_verificada": "<urlopen error [WinError 10013] Intento de acceso a un socket no permitido por sus permisos de acceso>"
+      }
+    },
+    {
+      "numero": 2,
+      "categoria": "Empresa",
+      "titulo": "Asemad/Fevama y el CDTM impulsan la digitalización del sector",
+      "descripcion": "La iniciativa, denominada «Digitalización compartida e IA en la industria de la Madera, Carpintería y Mueble», busca reforzar la competitividad empresarial.",
+      "cta": "Saber más",
+      "url_destino": "https://www.spainhabitat.es/digitalizacion-sector-mueble/",
+      "url_wordpress": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/12/foto-2-1.jpg",
+      "etiqueta_imagen": "<img class=\"news-card-image\" src=\"\"\n                              alt=\"Asemad/Fevama y el CDTM impulsan la digitalización del sector\"\n                              width=\"100%\" height=\"180\"\n                              style=\"border-radius: 10px; display: block; border: 0; width:100%; max-width: 100%; height:auto;\"\n                              title=\"Asemad/Fevama y el CDTM impulsan la digitalización del sector\" />",
+      "marcador_imagen": "<!-- PENDIENTE_IMAGEN_NOTICIA_2 -->",
+      "verificacion_imagen": {
+        "no_verificada": "<urlopen error [WinError 10013] Intento de acceso a un socket no permitido por sus permisos de acceso>"
+      }
+    },
+    {
+      "numero": 3,
+      "categoria": "Tendencias",
+      "titulo": "Aqua Splash: el nuevo Pantone 2027 evoca frescura y renovación",
+      "descripcion": "Una tonalidad azul verdosa que introduce una nueva dimensión cromática en el diseño de interiores, donde la serenidad convive con la vitalidad.",
+      "cta": "Descúbrelo",
+      "url_destino": "https://www.spainhabitat.es/el-color-de-2027-es-aqua-splash-y-evoca-la-renovacion/",
+      "url_wordpress": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/12/foto-3-1.jpg",
+      "etiqueta_imagen": "<img class=\"news-card-image\" src=\"\"\n                              alt=\"Aqua Splash: el nuevo Pantone 2027 evoca frescura y renovación\"\n                              width=\"100%\" height=\"180\"\n                              style=\"border-radius: 10px; display: block; border: 0; width:100%; max-width: 100%; height:auto;\"\n                              title=\"Aqua Splash: el nuevo Pantone 2027 evoca frescura y renovación\" />",
+      "marcador_imagen": "<!-- PENDIENTE_IMAGEN_NOTICIA_3 -->",
+      "verificacion_imagen": {
+        "estado": "No verificada; la conexión de red del entorno está restringida."
+      }
+    },
+    {
+      "numero": 4,
+      "categoria": "Ferias",
+      "titulo": "España, país invitado en MADE Expo 2027",
+      "descripcion": "La feria internacional de arquitectura y construcción, que se celebrará en Milán del 17 al 20 de noviembre de 2027, tendrá a España como invitado de honor",
+      "cta": "Quiero verlo",
+      "url_destino": "https://www.spainhabitat.es/made-expo-2027/",
+      "url_wordpress": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/12/foto-4-1.jpg",
+      "etiqueta_imagen": "<img class=\"news-card-image\" src=\"\"\n                              alt=\"España, país invitado en MADE Expo 2027\"\n                              width=\"100%\" height=\"180\"\n                              style=\"border-radius: 10px; display: block; border: 0; width:100%; max-width: 100%; height:auto;\"\n                              title=\"España, país invitado en MADE Expo 2027\" />",
+      "marcador_imagen": "<!-- PENDIENTE_IMAGEN_NOTICIA_4 -->",
+      "verificacion_imagen": {
+        "estado": "No verificada; la conexión de red del entorno está restringida."
+      }
+    },
+    {
+      "numero": 5,
+      "categoria": "Proyecto",
+      "titulo": "Ocha Yaki: renacer con acento japonés",
+      "descripcion": "Estudio Errecé firma la renovación integral de este restaurante japonés de Alfafar (Valencia), que crea una nueva identidad espacial tras la DANA de 2024.",
+      "cta": "Ver más",
+      "url_destino": "https://www.spainhabitat.es/interiorismo-restaurante-ocha-yaki/",
+      "url_wordpress": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/12/foto-5-1.jpg",
+      "etiqueta_imagen": "<img class=\"news-card-image\" src=\"\"\n                              alt=\"Ocha Yaki: renacer con acento japonés\"\n                              width=\"100%\" height=\"180\"\n                              style=\"border-radius: 10px; display: block; border: 0; width:100%; max-width: 100%; height:auto;\"\n                              title=\"Ocha Yaki: renacer con acento japonés\" />",
+      "marcador_imagen": "<!-- PENDIENTE_IMAGEN_NOTICIA_5 -->",
+      "verificacion_imagen": {
+        "estado": "No verificada; la conexión de red del entorno está restringida."
+      }
+    },
+    {
+      "numero": 6,
+      "categoria": "Producto",
+      "titulo": "`Vano´, nueva propuesta de Exportjunc y Mudat Estudio",
+      "descripcion": "Un mueble auxiliar de madera maciza que une la calidez artesanal de la madera noble con una estética arquitectónica.",
+      "cta": "Quier verlo",
+      "url_destino": "https://www.spainhabitat.es/vano-mueble-auxiliar-madera-maciza/",
+      "url_wordpress": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/12/foto-6-1-1.jpg",
+      "etiqueta_imagen": "<img class=\"news-card-image\" src=\"\"\n                              alt=\"`Vano´, nueva propuesta de Exportjunc y Mudat Estudio\"\n                              width=\"100%\" height=\"180\"\n                              style=\"border-radius: 10px; display: block; border: 0; width:100%; max-width: 100%; height:auto;\"\n                              title=\"`Vano´, nueva propuesta de Exportjunc y Mudat Estudio\" />",
+      "marcador_imagen": "<!-- PENDIENTE_IMAGEN_NOTICIA_6 -->",
+      "verificacion_imagen": {
+        "estado": "No verificada; la conexión de red del entorno está restringida."
+      }
+    },
+    {
+      "numero": 7,
+      "categoria": "Producto",
+      "titulo": "Nuevos herrajes integrados en el mueble de Ferramol",
+      "descripcion": "La Referencia 79 es un perfil tirador de aluminio que apuesta por la continuidad estética y la precisión en su instalación.",
+      "cta": "Descúbrelo",
+      "url_destino": "https://www.spainhabitat.es/ferramol-integra-el-tirador-en-el-diseno-del-mobiliario/",
+      "url_wordpress": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/12/foto-7-1.jpg",
+      "etiqueta_imagen": "<img class=\"news-card-image\" src=\"\"\n                              alt=\"Nuevos herrajes integrados en el mueble de Ferramol\"\n                              width=\"100%\" height=\"180\"\n                              style=\"border-radius: 10px; display: block; border: 0; width:100%; max-width: 100%; height:auto;\"\n                              title=\"Nuevos herrajes integrados en el mueble de Ferramol\" />",
+      "marcador_imagen": "<!-- PENDIENTE_IMAGEN_NOTICIA_7 -->",
+      "verificacion_imagen": {
+        "estado": "No verificada; la conexión de red del entorno está restringida."
+      }
+    }
+  ],
+  "banners_modificados": [
+    {
+      "anunciante": "BIESSE",
+      "sustituye": "INTERIHOTEL",
+      "posicion": "Primero de la fila de dos banners, junto a RESUINSA",
+      "url_imagen": "https://www.spainhabitat.es/spainhabitat/wp-content/uploads/2026/12/Banner-300x250-Rover-Cut-Pro-1.jpg",
+      "url_destino": "https://biesse.com/es/es/machines-wood/wood-cutting/rover-cut-pro-s-t/",
+      "verificacion": "Copiado del HTML del 10/12; disponibilidad no verificada en esta sesión."
+    }
+  ],
+  "incidencias": [
+    "Noticia 6: el CTA del Word dice «Quier verlo»; se conserva literal.",
+    "Noticia 6: se conservan los signos originales alrededor de `Vano´."
+  ],
+  "pendientes": [
+    "Disponibilidad de URLs no verificada: conexión de red restringida.",
+    "Revisión visual en escritorio y móvil no realizada: la política del navegador bloquea los archivos locales.",
+    "Prueba en Brevo no realizada."
+  ]
+}
